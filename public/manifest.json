@@ -1,0 +1,77 @@
+{
+  "name": "Guinea Smart Electricity",
+  "short_name": "GSE",
+  "description": "Plateforme intelligente EDG - Gestion électricité en Guinée avec IA",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#22c55e",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "/screenshot-mobile.png",
+      "sizes": "390x844",
+      "type": "image/png",
+      "form_factor": "narrow"
+    },
+    {
+      "src": "/screenshot-desktop.png",
+      "sizes": "1920x1080",
+      "type": "image/png",
+      "form_factor": "wide"
+    }
+  ],
+  "categories": ["utilities", "productivity", "lifestyle"],
+  "shortcuts": [
+    {
+      "name": "Payer facture",
+      "short_name": "Paiement",
+      "description": "Accès rapide au paiement de facture",
+      "url": "/citoyen/paiement",
+      "icons": [{ "src": "/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Signaler panne",
+      "short_name": "Signalement",
+      "description": "Signaler une anomalie rapidement",
+      "url": "/citoyen/signalement",
+      "icons": [{ "src": "/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Parler à EVA",
+      "short_name": "EVA",
+      "description": "Discuter avec l'assistant IA",
+      "url": "/citoyen/parler-eva",
+      "icons": [{ "src": "/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Mes tickets",
+      "short_name": "Tickets",
+      "description": "Suivre mes interventions",
+      "url": "/technicien/liste",
+      "icons": [{ "src": "/icon-192.png", "sizes": "192x192" }]
+    }
+  ],
+  "share_target": {
+    "action": "/citoyen/signalement",
+    "method": "GET",
+    "params": {
+      "title": "title",
+      "text": "text"
+    }
+  }
+}
